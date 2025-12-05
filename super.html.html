@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kai Yi Chen Packaging - Premium Packaging Materials & Machines</title>
+  <!-- 引入外部资源 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind 配置 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1E3A8A', // 深蓝色（商务专业）
+            secondary: '#F97316', // 橙色（CTA强调）
+            cream: {
+              50: '#FAF7F4',
+              100: '#F8F5F2', // 主米白色背景
+              200: '#F1ECE6',
+              300: '#E5DFD6',
+            },
+            gray: {
+              100: '#F9FAFB',
+              200: '#F3F4F6',
+              300: '#E5E7EB',
+              400: '#9CA3AF',
+              500: '#6B7280',
+              600: '#4B5563',
+              700: '#374151',
+              800: '#1F2937',
+              900: '#111827',
+            }
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+            'card-hover': '0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04)',
+          }
+        },
+      }
+    }
+  </script>
+  
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .transition-custom {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    }
+  </style>
+</head>
+
+<body class="font-inter bg-cream-100 text-gray-800 antialiased">
+  <!-- WhatsApp 悬浮按钮 -->
+  <a href="https://wa.me/8613800138000" target="_blank" rel="noopener noreferrer" 
+     class="fixed right-6 bottom-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-custom z-50">
+    <i class="fa fa-whatsapp text-2xl"></i>
+  </a>
+
+  <!-- 导航栏 -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 bg-cream-100/95 backdrop-blur-sm z-40 transition-custom shadow-sm">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-2">
+          <div class="bg-primary text-white p-2 rounded-md">
+            <i class="fa fa-box text-xl"></i>
+          </div>
+          <span class="text-xl font-bold text-primary">Kai Yi Chen</span>
+        </a>
+
+        <!-- 桌面端导航 -->
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="#home" class="text-gray-700 hover:text-primary font-medium transition-custom">Home</a>
+          <a href="#about" class="text-gray-700 hover:text-primary font-medium transition-custom">About Us</a>
+          <a href="#products" class="text-gray-700 hover:text-primary font-medium transition-custom">Products</a>
+          <a href="#solutions" class="text-gray-700 hover:text-primary font-medium transition-custom">Solutions</a>
+          <a href="#testimonials" class="text-gray-700 hover:text-primary font-medium transition-custom">Testimonials</a>
+          <a href="#contact" class="text-gray-700 hover:text-primary font-medium transition-custom">Contact</a>
+        </nav>
+
+        <!-- 联系按钮 -->
+        <div class="hidden md:block">
+          <a href="#contact" class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-md font-medium transition-custom shadow-md hover:shadow-lg">
+            Get a Quote
+          </a>
+        </div>
+
+        <!-- 移动端菜单按钮 -->
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fa fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端导航菜单 -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg absolute w-full">
+      <div class="container mx-auto px-4 py-3 space-y-3">
+        <a href="#home" class="block text-gray-700 hover:text-primary py-2 font-medium">Home</a>
+        <a href="#about" class="block text-gray-700 hover:text-primary py-2 font-medium">About Us</a>
+        <a href="#products" class="block text-gray-700 hover:text-primary py-2 font-medium">Products</a>
+        <a href="#solutions" class="block text-gray-700 hover:text-primary py-2 font-medium">Solutions</a>
+        <a href="#testimonials" class="block text-gray-700 hover:text-primary py-2 font-medium">Testimonials</a>
+        <a href="#contact" class="block text-gray-700 hover:text-primary py-2 font-medium">Contact</a>
+        <a href="#contact" class="block bg-primary hover:bg-primary/90 text-white px-5 py-3 rounded-md font-medium text-center transition-custom">
+          Get a Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- 英雄区 -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-cream-100 to-cream-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-10 md:mb-0">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold text-gray-900 leading-tight mb-6">
+              Premium <span class="text-primary">Packaging Solutions</span> for Global Businesses
+            </h1>
+            <p class="text-gray-600 text-lg md:text-xl mb-8 max-w-lg">
+              High-quality cushioning materials, inflatable machines, and custom packaging solutions to protect your products during shipping.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#products" class="bg-secondary hover:bg-secondary/90 text-white px-6 py-3 rounded-md font-semibold transition-custom shadow-lg hover:shadow-xl text-center">
+                Explore Products
+              </a>
+              <a href="#contact" class="bg-white hover:bg-gray-50 text-primary border border-primary px-6 py-3 rounded-md font-semibold transition-custom shadow-md hover:shadow-lg text-center">
+                Contact Us
+              </a>
+            </div>
+            <div class="mt-10 flex items-center space-x-6">
+              <div class="flex -space-x-2">
+                <img src="https://picsum.photos/id/1001/40/40" alt="Client" class="w-10 h-10 rounded-full border-2 border-white">
+                <img src="https://picsum.photos/id/1002/40/40" alt="Client" class="w-10 h-10 rounded-full border-2 border-white">
+                <img src="https://picsum.photos/id/1003/40/40" alt="Client" class="w-10 h-10 rounded-full border-2 border-white">
+                <img src="https://picsum.photos/id/1004/40/40" alt="Client" class="w-10 h-10 rounded-full border-2 border-white">
+              </div>
+              <div>
+                <div class="flex items-center text-yellow-400 mb-1">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-o"></i>
+                </div>
+                <p class="text-gray-600 text-sm">Trusted by 500+ global clients</p>
+              </div>
+            </div>
+          </div>
+          <div class="md:w-1/2 relative">
+            <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition-custom">
+              <img src="https://picsum.photos/id/325/800/600" alt="Packaging Solutions" class="w-full h-auto">
+            </div>
+            <div class="absolute -top-6 -right-6 w-40 h-40 bg-secondary/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-10 -left-10 w-60 h-60 bg-primary/10 rounded-full blur-3xl"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 波浪装饰 -->
+      <div class="absolute bottom-0 left-0 right-0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" class="w-full h-auto fill-cream-100">
+          <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,100L1360,100C1280,100,1120,100,960,100C800,100,640,100,480,100C320,100,160,100,80,100L0,100Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 公司简介 -->
+    <section id="about" class="py-16 bg-cream-100">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">About Kai Yi Chen Packaging</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">Your Reliable Partner for High-Quality Packaging Materials and Machinery</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/2">
+            <div class="relative">
+              <img src="https://picsum.photos/id/1048/600/400" alt="Company Factory" class="w-full h-auto rounded-xl shadow-xl">
+              <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-lg shadow-lg">
+                <div class="flex items-center space-x-3">
+                  <div class="bg-primary text-white p-2 rounded-md">
+                    <i class="fa fa-trophy"></i>
+                  </div>
+                  <div>
+                    <p class="text-2xl font-bold text-gray-900">15+ Years</p>
+                    <p class="text-gray-600 text-sm">Industry Experience</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:w-1/2">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">We Deliver Packaging Excellence Worldwide</h3>
+            <p class="text-gray-600 mb-6">
+              Huizhou Kai Yi Chen Packaging Materials Co., Ltd is a leading manufacturer and supplier of packaging materials and machinery. With over 15 years of experience, we specialize in providing high-quality cushioning materials, inflatable packaging machines, and custom packaging solutions to businesses around the globe.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+              <div class="flex items-start space-x-3">
+                <div class="bg-primary/10 text-primary p-2 rounded-md mt-1">
+                  <i class="fa fa-check-circle"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-gray-900 mb-1">Premium Quality</h4>
+                  <p class="text-gray-600 text-sm">Strict quality control standards</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div class="bg-primary/10 text-primary p-2 rounded-md mt-1">
+                  <i class="fa fa-globe"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-gray-900 mb-1">Global Reach</h4>
+                  <p class="text-gray-600 text-sm">Export to 50+ countries</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div class="bg-primary/10 text-primary p-2 rounded-md mt-1">
+                  <i class="fa fa-cogs"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-gray-900 mb-1">Advanced Technology</h4>
+                  <p class="text-gray-600 text-sm">State-of-the-art production facilities</p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div class="bg-primary/10 text-primary p-2 rounded-md mt-1">
+                  <i class="fa fa-users"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-gray-900 mb-1">Custom Solutions</h4>
+                  <p class="text-gray-600 text-sm">Tailored to your specific needs</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#contact" class="inline-flex items-center text-primary font-semibold hover:text-primary/80 transition-custom">
+              Learn More About Us
+              <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 统计数据 -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20">
+          <div class="bg-white p-6 rounded-xl shadow-card text-center">
+            <div class="text-4xl font-bold text-primary mb-2" id="counter-1">0</div>
+            <p class="text-gray-600">Global Clients</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-card text-center">
+            <div class="text-4xl font-bold text-primary mb-2" id="counter-2">0</div>
+            <p class="text-gray-600">Products Range</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-card text-center">
+            <div class="text-4xl font-bold text-primary mb-2" id="counter-3">0</div>
+            <p class="text-gray-600">Countries Served</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-card text-center">
+            <div class="text-4xl font-bold text-primary mb-2" id="counter-4">0</div>
+            <p class="text-gray-600">Years of Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 产品展示（带分页） -->
+    <section id="products" class="py-16 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">Our Product Range</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">High-quality packaging materials and machinery for every industry need</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <!-- 产品分类筛选 -->
+        <div class="flex flex-wrap justify-center gap-3 mb-12">
+          <button class="product-filter active bg-primary text-white px-5 py-2 rounded-full text-sm font-medium transition-custom" data-category="all">
+            All Products
+          </button>
+          <button class="product-filter bg-cream-200 hover:bg-cream-300 text-gray-700 px-5 py-2 rounded-full text-sm font-medium transition-custom" data-category="cushion">
+            Cushioning Materials
+          </button>
+          <button class="product-filter bg-cream-200 hover:bg-cream-300 text-gray-700 px-5 py-2 rounded-full text-sm font-medium transition-custom" data-category="inflatable">
+            Inflatable Machines
+          </button>
+          <button class="product-filter bg-cream-200 hover:bg-cream-300 text-gray-700 px-5 py-2 rounded-full text-sm font-medium transition-custom" data-category="protective">
+            Protective Films
+          </button>
+          <button class="product-filter bg-cream-200 hover:bg-cream-300 text-gray-700 px-5 py-2 rounded-full text-sm font-medium transition-custom" data-category="custom">
+            Custom Packaging
+          </button>
+        </div>
+
+        <!-- 产品网格（带分页） -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="products-grid">
+          <!-- 产品1 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="cushion">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/326/400/300" alt="Bubble Wrap" class="w-full h-48 object-cover transition-custom hover:scale-105">
+              <div class="absolute top-3 left-3 bg-secondary text-white text-xs font-medium px-2 py-1 rounded">
+                Best Seller
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Air Bubble Wrap</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">High-quality bubble wrap for safe product transportation and protection.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$12.99 - $29.99</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品2 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="inflatable">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/48/400/300" alt="Inflatable Machine" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Automatic Inflatable Machine</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Efficient inflatable packaging machine for on-demand cushioning.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$1,299.00</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品3 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="protective">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/28/400/300" alt="Stretch Film" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Stretch Wrap Film</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Heavy-duty stretch film for secure pallet wrapping and load stability.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$8.99 - $19.99</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品4 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="custom">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/36/400/300" alt="Custom Box" class="w-full h-48 object-cover transition-custom hover:scale-105">
+              <div class="absolute top-3 left-3 bg-primary text-white text-xs font-medium px-2 py-1 rounded">
+                Custom
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Custom Corrugated Boxes</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Tailor-made corrugated boxes for your specific product dimensions.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">Custom Quote</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品5 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="cushion">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/328/400/300" alt="Foam Sheets" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">EPE Foam Sheets</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Shock-absorbent EPE foam sheets for delicate product protection.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$15.99 - $34.99</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品6 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="inflatable">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/49/400/300" alt="Handheld Inflator" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Handheld Inflator</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Portable handheld inflator for small-scale packaging operations.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$249.00</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品7 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="protective">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/29/400/300" alt="BOPP Film" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">BOPP Packaging Film</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Clear BOPP film for food packaging and product display.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">$9.99 - $22.99</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品8 -->
+          <div class="product-item bg-cream-50 rounded-xl overflow-hidden shadow-card hover:shadow-card-hover transition-custom" data-category="custom">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/id/37/400/300" alt="Custom Bags" class="w-full h-48 object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-4">
+              <h3 class="font-semibold text-gray-900 mb-2 line-clamp-1">Custom Printed Bags</h3>
+              <p class="text-gray-600 text-sm mb-3 line-clamp-2">Branded custom printed bags for product packaging and promotion.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-primary font-bold">Custom Quote</span>
+                <a href="#" class="text-primary hover:text-primary/80 transition-custom">
+                  <i class="fa fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 分页控件 -->
+        <div class="flex justify-center mt-12" id="pagination">
+          <button class="pagination-btn prev-btn bg-cream-200 hover:bg-cream-300 text-gray-700 w-10 h-10 rounded-full flex items-center justify-center mr-2 transition-custom" disabled>
+            <i class="fa fa-chevron-left text-sm"></i>
+          </button>
+          <button class="pagination-btn active bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center mx-1 transition-custom" data-page="1">1</button>
+          <button class="pagination-btn bg-cream-200 hover:bg-cream-300 text-gray-700 w-10 h-10 rounded-full flex items-center justify-center mx-1 transition-custom" data-page="2">2</button>
+          <button class="pagination-btn bg-cream-200 hover:bg-cream-300 text-gray-700 w-10 h-10 rounded-full flex items-center justify-center mx-1 transition-custom" data-page="3">3</button>
+          <button class="pagination-btn next-btn bg-cream-200 hover:bg-cream-300 text-gray-700 w-10 h-10 rounded-full flex items-center justify-center ml-2 transition-custom">
+            <i class="fa fa-chevron-right text-sm"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 解决方案 -->
+    <section id="solutions" class="py-16 bg-cream-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">Packaging Solutions</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">Tailored packaging solutions for various industries and applications</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- 解决方案1 -->
+          <div class="bg-white rounded-xl shadow-card hover:shadow-card-hover transition-custom overflow-hidden">
+            <div class="h-48 overflow-hidden">
+              <img src="https://picsum.photos/id/106/600/400" alt="E-commerce Packaging" class="w-full h-full object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-6">
+              <div class="bg-primary/10 text-primary w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                <i class="fa fa-shopping-cart text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">E-commerce Packaging</h3>
+              <p class="text-gray-600 mb-4">
+                Cost-effective and protective packaging solutions for e-commerce businesses, ensuring products arrive safely to customers worldwide.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Lightweight packaging to reduce shipping costs</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Branded packaging options for customer experience</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>On-demand packaging solutions</span>
+                </li>
+              </ul>
+              <a href="#" class="inline-flex items-center text-primary font-semibold hover:text-primary/80 transition-custom">
+                Learn More
+                <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 解决方案2 -->
+          <div class="bg-white rounded-xl shadow-card hover:shadow-card-hover transition-custom overflow-hidden">
+            <div class="h-48 overflow-hidden">
+              <img src="https://picsum.photos/id/111/600/400" alt="Industrial Packaging" class="w-full h-full object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-6">
+              <div class="bg-primary/10 text-primary w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                <i class="fa fa-industry text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">Industrial Packaging</h3>
+              <p class="text-gray-600 mb-4">
+                Heavy-duty packaging solutions for industrial equipment and components, providing maximum protection during transportation and storage.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Heavy-duty corrugated boxes and crates</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Custom foam inserts for precision protection</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Pallet wrapping and load stabilization</span>
+                </li>
+              </ul>
+              <a href="#" class="inline-flex items-center text-primary font-semibold hover:text-primary/80 transition-custom">
+                Learn More
+                <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 解决方案3 -->
+          <div class="bg-white rounded-xl shadow-card hover:shadow-card-hover transition-custom overflow-hidden">
+            <div class="h-48 overflow-hidden">
+              <img src="https://picsum.photos/id/292/600/400" alt="Food Packaging" class="w-full h-full object-cover transition-custom hover:scale-105">
+            </div>
+            <div class="p-6">
+              <div class="bg-primary/10 text-primary w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                <i class="fa fa-cutlery text-xl"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">Food Packaging</h3>
+              <p class="text-gray-600 mb-4">
+                Food-safe packaging solutions that preserve freshness, ensure hygiene, and comply with international food safety standards.
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Food-grade materials and films</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Vacuum packaging and barrier films</span>
+                </li>
+                <li class="flex items-center text-gray-600">
+                  <i class="fa fa-check text-primary mr-2"></i>
+                  <span>Custom printed food packaging</span>
+                </li>
+              </ul>
+              <a href="#" class="inline-flex items-center text-primary font-semibold hover:text-primary/80 transition-custom">
+                Learn More
+                <i class="fa fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section id="testimonials" class="py-16 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">Testimonials from satisfied customers around the world</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- 评价1 -->
+          <div class="bg-cream-50 rounded-xl p-6 shadow-card hover:shadow-card-hover transition-custom">
+            <div class="flex items-center space-x-1 text-yellow-400 mb-4">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <p class="text-gray-600 mb-6 italic">
+              "Kai Yi Chen's packaging solutions have significantly reduced our product damage rate during shipping. Their bubble wrap and inflatable packaging machines are of excellent quality and have saved us thousands in replacement costs."
+            </p>
+            <div class="flex items-center">
+              <img src="https://picsum.photos/id/1012/60/60" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-semibold text-gray-900">John Smith</h4>
+                <p class="text-gray-600 text-sm">Logistics Manager, USA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 评价2 -->
+          <div class="bg-cream-50 rounded-xl p-6 shadow-card hover:shadow-card-hover transition-custom">
+            <div class="flex items-center space-x-1 text-yellow-400 mb-4">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+            </div>
+            <p class="text-gray-600 mb-6 italic">
+              "We've been working with Kai Yi Chen for over 5 years and are extremely satisfied with their products and service. Their custom packaging solutions perfectly fit our needs, and their team is always responsive to our requirements."
+            </p>
+            <div class="flex items-center">
+              <img src="https://picsum.photos/id/1027/60/60" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-semibold text-gray-900">Sarah Johnson</h4>
+                <p class="text-gray-600 text-sm">Purchasing Director, Germany</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 评价3 -->
+          <div class="bg-cream-50 rounded-xl p-6 shadow-card hover:shadow-card-hover transition-custom">
+            <div class="flex items-center space-x-1 text-yellow-400 mb-4">
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star"></i>
+              <i class="fa fa-star-half-o"></i>
+            </div>
+            <p class="text-gray-600 mb-6 italic">
+              "The EPE foam sheets from Kai Yi Chen have been a game-changer for our electronics packaging. They provide excellent protection for our delicate components while being lightweight enough to keep shipping costs down. Highly recommended!"
+            </p>
+            <div class="flex items-center">
+              <img src="https://picsum.photos/id/1025/60/60" alt="Client" class="w-12 h-12 rounded-full object-cover mr-4">
+              <div>
+                <h4 class="font-semibold text-gray-900">David Lee</h4>
+                <p class="text-gray-600 text-sm">Operations Manager, Singapore</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-cream-100">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">Answers to common questions about our products and services</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+          <div class="space-y-4" id="faq-container">
+            <!-- FAQ 1 -->
+            <div class="bg-white rounded-xl shadow-card overflow-hidden">
+              <button class="faq-question w-full flex justify-between items-center p-6 text-left font-semibold text-gray-900 hover:bg-cream-50 transition-custom">
+                <span>What is the minimum order quantity for your products?</span>
+                <i class="fa fa-chevron-down text-primary transition-custom"></i>
+              </button>
+              <div class="faq-answer bg-cream-50 p-6 hidden">
+                <p class="text-gray-600">
+                  Our minimum order quantity (MOQ) varies by product. For standard packaging materials like bubble wrap and stretch film, the MOQ is usually 10 rolls. For custom packaging solutions and machinery, the MOQ is typically 1 unit. We can provide more specific information based on your exact requirements.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-white rounded-xl shadow-card overflow-hidden">
+              <button class="faq-question w-full flex justify-between items-center p-6 text-left font-semibold text-gray-900 hover:bg-cream-50 transition-custom">
+                <span>Do you offer custom packaging solutions?</span>
+                <i class="fa fa-chevron-down text-primary transition-custom"></i>
+              </button>
+              <div class="faq-answer bg-cream-50 p-6 hidden">
+                <p class="text-gray-600">
+                  Yes, we specialize in custom packaging solutions tailored to your specific needs. We can create custom-sized boxes, printed packaging with your brand logo, and specialized cushioning solutions for unique products. Our team will work with you to design the perfect packaging solution for your products.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-white rounded-xl shadow-card overflow-hidden">
+              <button class="faq-question w-full flex justify-between items-center p-6 text-left font-semibold text-gray-900 hover:bg-cream-50 transition-custom">
+                <span>What is your lead time for production and delivery?</span>
+                <i class="fa fa-chevron-down text-primary transition-custom"></i>
+              </button>
+              <div class="faq-answer bg-cream-50 p-6 hidden">
+                <p class="text-gray-600">
+                  For standard products in stock, we can ship within 3-5 business days. For custom orders, the production lead time is typically 7-15 business days, depending on the complexity and quantity. Shipping time varies by destination but usually takes 5-30 business days via sea freight or 3-7 business days via air freight.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-white rounded-xl shadow-card overflow-hidden">
+              <button class="faq-question w-full flex justify-between items-center p-6 text-left font-semibold text-gray-900 hover:bg-cream-50 transition-custom">
+                <span>Do you provide international shipping?</span>
+                <i class="fa fa-chevron-down text-primary transition-custom"></i>
+              </button>
+              <div class="faq-answer bg-cream-50 p-6 hidden">
+                <p class="text-gray-600">
+                  Yes, we ship our products to over 50 countries worldwide. We work with reliable logistics partners to provide sea freight, air freight, and express shipping options. We can handle all necessary documentation for international shipping, including commercial invoices, packing lists, and certificates of origin.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="bg-white rounded-xl shadow-card overflow-hidden">
+              <button class="faq-question w-full flex justify-between items-center p-6 text-left font-semibold text-gray-900 hover:bg-cream-50 transition-custom">
+                <span>What payment terms do you accept?</span>
+                <i class="fa fa-chevron-down text-primary transition-custom"></i>
+              </button>
+              <div class="faq-answer bg-cream-50 p-6 hidden">
+                <p class="text-gray-600">
+                  We accept various payment terms to accommodate our international clients, including T/T (Telegraphic Transfer), L/C (Letter of Credit), Western Union, and PayPal for small orders. For regular clients, we can offer more flexible payment terms based on your credit history with us.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gray-900 mb-4">Contact Us</h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-lg">Get in touch with us for a quote or more information about our products and services</p>
+          <div class="mt-6 w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <div class="bg-cream-50 rounded-xl p-8 shadow-card mb-8">
+              <h3 class="text-xl font-bold text-gray-900 mb-6">Contact Information</h3>
+              <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                  <div class="bg-primary/10 text-primary w-10 h-10 rounded-full flex items-center justify-center mt-1">
+                    <i class="fa fa-map-marker"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Address</h4>
+                    <p class="text-gray-600">Huizhou Kai Yi Chen Packaging Materials Co., Ltd<br>Industrial Zone, Huizhou, Guangdong, China</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                  <div class="bg-primary/10 text-primary w-10 h-10 rounded-full flex items-center justify-center mt-1">
+                    <i class="fa fa-phone"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Phone</h4>
+                    <p class="text-gray-600">+86 138 0013 8000</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                  <div class="bg-primary/10 text-primary w-10 h-10 rounded-full flex items-center justify-center mt-1">
+                    <i class="fa fa-envelope"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Email</h4>
+                    <p class="text-gray-600">info@kaiyichenpackaging.com</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                  <div class="bg-primary/10 text-primary w-10 h-10 rounded-full flex items-center justify-center mt-1">
+                    <i class="fa fa-clock-o"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Business Hours</h4>
+                    <p class="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM (GMT+8)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-cream-50 rounded-xl p-8 shadow-card">
+              <h3 class="text-xl font-bold text-gray-900 mb-6">Follow Us</h3>
+              <div class="flex space-x-4">
+                <a href="#" class="bg-primary/10 hover:bg-primary/20 text-primary w-12 h-12 rounded-full flex items-center justify-center transition-custom">
+                  <i class="fa fa-facebook"></i>
+                </a>
+                <a href="#" class="bg-primary/10 hover:bg-primary/20 text-primary w-12 h-12 rounded-full flex items-center justify-center transition-custom">
+                  <i class="fa fa-linkedin"></i>
+                </a>
+                <a href="#" class="bg-primary/10 hover:bg-primary/20 text-primary w-12 h-12 rounded-full flex items-center justify-center transition-custom">
+                  <i class="fa fa-instagram"></i>
+                </a>
+                <a href="#" class="bg-primary/10 hover:bg-primary/20 text-primary w-12 h-12 rounded-full flex items-center justify-center transition-custom">
+                  <i class="fa fa-twitter"></i>
+                </a>
+              </div>
+              <div class="mt-8">
+                <h4 class="font-semibold text-gray-900 mb-4">Newsletter</h4>
+                <p class="text-gray-600 mb-4">Subscribe to our newsletter for the latest products and promotions</p>
+                <form class="flex">
+                  <input type="email" placeholder="Your email address" class="px-4 py-2 rounded-l-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent flex-grow">
+                  <button type="submit" class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-r-md transition-custom">
+                    Subscribe
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="bg-cream-50 rounded-xl p-8 shadow-card">
+              <h3 class="text-xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
+              <form id="contact-form">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                  <div>
+                    <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                    <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white" required>
+                  </div>
+                  <div>
+                    <label for="email" class="block text-gray-700 font-medium mb-2">Your Email</label>
+                    <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white" required>
+                  </div>
+                </div>
+                <div class="mb-6">
+                  <label for="company" class="block text-gray-700 font-medium mb-2">Company Name</label>
+                  <input type="text" id="company" name="company" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white">
+                </div>
+                <div class="mb-6">
+                  <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+                  <select id="subject" name="subject" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white">
+                    <option value="">Select a subject</option>
+                    <option value="product-inquiry">Product Inquiry</option>
+                    <option value="custom-quotation">Custom Quotation</option>
+                    <option value="order-status">Order Status</option>
+                    <option value="technical-support">Technical Support</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="mb-6">
+                  <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                  <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white" required></textarea>
+                </div>
+                <button type="submit" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-custom shadow-md hover:shadow-lg w-full">
+                  Send Message
+                </button>
+              </form>
+            </div>
+
+            <!-- 地图 -->
+            <div class="mt-8 rounded-xl overflow-hidden shadow-card h-64">
+              <img src="https://picsum.photos/id/1031/800/400" alt="Company Location" class="w-full h-full object-cover">
+              <!-- 实际项目中可替换为真实地图 -->
+              <!-- <iframe src="https://www.google.com/maps/embed?pb=!" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div>
+          <div class="flex items-center space-x-2 mb-6">
+            <div class="bg-white text-primary p-2 rounded-md">
+              <i class="fa fa-box text-xl"></i>
+            </div>
+            <span class="text-xl font-bold">Kai Yi Chen</span>
+          </div>
+          <p class="text-gray-400 mb-6">
+            Providing high-quality packaging materials and machinery to businesses worldwide for over 15 years.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-400 hover:text-white transition-custom">
+              <i class="fa fa-facebook"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-custom">
+              <i class="fa fa-linkedin"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-custom">
+              <i class="fa fa-instagram"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-custom">
+              <i class="fa fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#home" class="text-gray-400 hover:text-white transition-custom">Home</a></li>
+            <li><a href="#about" class="text-gray-400 hover:text-white transition-custom">About Us</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-white transition-custom">Products</a></li>
+            <li><a href="#solutions" class="text-gray-400 hover:text-white transition-custom">Solutions</a></li>
+            <li><a href="#testimonials" class="text-gray-400 hover:text-white transition-custom">Testimonials</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-white transition-custom">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-6">Product Categories</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Cushioning Materials</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Inflatable Machines</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Protective Films</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Custom Packaging</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Corrugated Boxes</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-custom">Packaging Accessories</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-6">Contact Information</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start space-x-3">
+              <i class="fa fa-map-marker text-gray-400 mt-1"></i>
+              <span class="text-gray-400">Huizhou Kai Yi Chen Packaging Materials Co., Ltd<br>Industrial Zone, Huizhou, Guangdong, China</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fa fa-phone text-gray-400"></i>
+              <span class="text-gray-400">+86 138 0013 8000</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fa fa-envelope text-gray-400"></i>
+              <span class="text-gray-400">info@kaiyichenpackaging.com</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fa fa-whatsapp text-gray-400"></i>
+              <span class="text-gray-400">+86 138 0013 8000</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+        <p class="text-gray-400 text-sm mb-4 md:mb-0">
+          &copy; 2024 Huizhou Kai Yi Chen Packaging Materials Co., Ltd. All rights reserved.
+        </p>
+        <div class="flex space-x-6">
+          <a href="#" class="text-gray-400 hover:text-white text-sm transition-custom">Privacy Policy</a>
+          <a href="#" class="text-gray-400 hover:text-white text-sm transition-custom">Terms of Service</a>
+          <a href="#" class="text-gray-400 hover:text-white text-sm transition-custom">Shipping Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // 导航栏滚动效果
+    window.addEventListener('scroll', function() {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-md');
+        navbar.classList.remove('shadow-sm');
+      } else {
+        navbar.classList.remove('shadow-md');
+        navbar.classList.add('shadow-sm');
+      }
+    });
+
+    // 移动端菜单切换
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuToggle.addEventListener('click', function() {
+      mobileMenu.classList.toggle('hidden');
+      if (mobileMenu.classList.contains('hidden')) {
+        menuToggle.innerHTML = '<i class="fa fa-bars text-2xl"></i>';
+      } else {
+        menuToggle.innerHTML = '<i class="fa fa-times text-2xl"></i>';
+      }
+    });
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        // 关闭移动端菜单
+        if (!mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          menuToggle.innerHTML = '<i class="fa fa-bars text-2xl"></i>';
+        }
+        
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // 产品筛选
+    const filterButtons = document.querySelectorAll('.product-filter');
+    const productItems = document.querySelectorAll('.product-item');
+    
+    filterButtons.forEach(button => {
+      button.addEventListener('click', function() {
+        // 更新按钮样式
+        filterButtons.forEach(btn => {
+          btn.classList.remove('active', 'bg-primary', 'text-white');
+          btn.classList.add('bg-cream-200', 'text-gray-700');
+        });
+        this.classList.add('active', 'bg-primary', 'text-white');
+        this.classList.remove('bg-cream-2
